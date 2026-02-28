@@ -1,5 +1,11 @@
+import Hero from "./Hero";
+import RaiseTicket from "./RaiseTicket";
+
 export default function SupportPage(){
     return(
-        <h1>Support</h1>
+        <>
+            <Hero/>
+            <RaiseTicket/>
+        </>
     )
 }
