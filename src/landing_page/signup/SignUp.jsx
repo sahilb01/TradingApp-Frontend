@@ -16,7 +16,7 @@ export default function Signup() {
 
     e.preventDefault();
 
-    await axios.post("http://localhost:3002/signup", form);
+    await axios.post(`${import.meta.env.VITE_API_URL}/signup`, form);
 
     navigate("/login");
 

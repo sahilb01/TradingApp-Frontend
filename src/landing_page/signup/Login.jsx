@@ -8,7 +8,7 @@ export default function Login() {
   const handleLogin = async (e) => {
     e.preventDefault();
 
-    const res = await axios.post("http://localhost:3002/login", {
+    const res = await axios.post(`${import.meta.env.VITE_API_URL}/login`, {
       email,
       password,
     });
