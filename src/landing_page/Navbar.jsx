@@ -28,6 +28,11 @@ export default function Navbar() {
                 </Link>
               </li>
               <li class="nav-item">
+                <Link class="nav-link active" aria-current="page" to="/login">
+                  Login
+                </Link>
+              </li>
+              <li class="nav-item">
                 <Link class="nav-link active" to="/about">
                   About
                 </Link>

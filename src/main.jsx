@@ -12,6 +12,7 @@ import SupportPage from './landing_page/support/SupportPage.jsx';
 import Navbar from './landing_page/Navbar.jsx';
 import Footer from './landing_page/Footer.jsx';
 import NotFound from './landing_page/NotFound.jsx';
+import Login from './landing_page/signup/Login.jsx';
 
 createRoot(document.getElementById('root')).render(
   <BrowserRouter>
@@ -19,6 +20,7 @@ createRoot(document.getElementById('root')).render(
     <Routes>
       <Route path='/' element={<HomePage/>}></Route>
       <Route path='/signup' element={<SignUp/>}></Route>
+      <Route path="/login" element={<Login/>} />
       <Route path='/products' element={<ProductPage/>}></Route>
       <Route path='/about' element={<AboutPage/>}></Route>
       <Route path='/pricing' element={<PricingPage/>}></Route>
