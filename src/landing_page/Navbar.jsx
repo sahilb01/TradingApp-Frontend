@@ -6,7 +6,7 @@ export default function Navbar() {
       <nav class="navbar navbar-expand-lg border-bottom" style={{backgroundColor:'#fff'}}>
         <div class="container p-2">
           <Link class="navbar-brand" style={{marginLeft:'10px'}} to="/">
-            <img src="media/images/logo.svg" style={{width:'25%'}} alt="Logo" />
+            <img src="/media/images/logo.svg" style={{width:'25%'}} alt="Logo" />
           </Link>
           <button
             class="navbar-toggler"
